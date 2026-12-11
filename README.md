@@ -1,8 +1,8 @@
-# LUX SPACE — React 5: Order Processing System
+# LUX SPACE — Order Processing System
 
 React 5 extends the supplied LUX SPACE React 4 Shopping Cart project. It preserves the React/Vite frontend, Express API, MongoDB models, authentication, customer/admin roles, product catalogue, shopping cart, profile and password-management experience.
 
-## React 5 features
+## React features
 
 ### Customer
 - Browse products and manage a MongoDB-backed, user-specific cart.
@@ -31,22 +31,22 @@ React 5 extends the supplied LUX SPACE React 4 Shopping Cart project. It preserv
 ## Project structure
 
 ```text
-LUX_SPACE_REACT_05/
+REACT_A/
 ├── Client/
 │   └── src/
 │       ├── pages/
 │       │   ├── Checkout.jsx
 │       │   ├── Orders.jsx
-│       │   └── ...existing React 4 pages
+│       │   └── ...existing React pages
 │       ├── App.jsx
 │       └── App.css
 └── server/
     ├── models/
     │   ├── Order.js
-    │   └── ...existing React 4 models
+    │   └── ...existing React models
     ├── routes/
     │   ├── orders.js
-    │   └── ...existing React 4 routes
+    │   └── ...existing React routes
     └── server.js
 ```
 
@@ -82,7 +82,7 @@ npm run dev
 
 Open the Vite URL, normally `http://localhost:5173`.
 
-## Test React 5
+## Test React :
 
 1. Start MongoDB, backend and frontend.
 2. Log in as Admin and add products if the catalogue is empty.
